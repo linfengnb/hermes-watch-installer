@@ -5,7 +5,7 @@ Windows 工具：把 HermesEnabler 爱马仕表盘一次装到 iPhone 和 Apple 
 ## 支持范围（先核对，不符合不要装）
 - Apple Watch：watchOS 27.0–27.3 beta 1（27.3 正式版暂未正式支持，等官方消息）
 - iPhone：iOS 17.0–27.3 / 27.4 beta 1
-- 电脑：Windows 10/11 x64（Mac 版制作中）
+- 电脑：Windows 10/11 x64；macOS 13+（Intel/Apple Silicon 通用版）
 - 账号：免费 Apple ID 即可，证书 7 天过期需续签
 
 ## 功能和作用
@@ -17,7 +17,9 @@ Windows 工具：把 HermesEnabler 爱马仕表盘一次装到 iPhone 和 Apple 
 - 证书满额提示：换一个没装过东西的 Apple ID 即可
 
 ## 下载
-最新版：https://github.com/linfengnb/hermes-watch-installer/releases/download/v1.3/hermes-watch-installer.zip
+最新版 v1.4：
+- Windows：https://github.com/linfengnb/hermes-watch-installer/releases/download/v1.4/hermes-watch-installer.zip
+- Mac：https://github.com/linfengnb/hermes-watch-installer/releases/download/v1.4/hermes-watch-installer-mac.zip
 包里有工具 iloader-cli.exe、中文使用说明和执行指南 PDF。
 
 ## 安装步骤
@@ -39,6 +41,10 @@ Windows 工具：把 HermesEnabler 爱马仕表盘一次装到 iPhone 和 Apple 
 5. 输密码：不显示是正常的；键盘按 Shift 切英文，出现中文候选框就删掉重输
 6. 输手机上的 6 位验证码
 7. 看到手表 100% 和 DONE 就是装好了
+
+#### Mac
+
+终端 cd 到文件夹 → `xattr -dr com.apple.quarantine ./iloader-cli` → `./iloader-cli HermesEnabler.ipa`，其余步骤相同。
 
 运行状态对照（--agent 模式逐行输出）：
 - STATUS: device_found → 已找到手机，等待
