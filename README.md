@@ -8,6 +8,9 @@ Windows 工具：把 HermesEnabler 爱马仕表盘一次装到 iPhone 和 Apple 
 - 自动处理 App Group：手表端的 Backup MG 备份能正常工作。
 - 证书满额提示：账号证书满时换一个没装过东西的 Apple ID 即可。
 
+## 给 AI 助手用（豆包等）
+把仓库链接和仓库里的《AI-Agent安装执行指南.pdf》发给你的 AI 助手，说「照这份指南帮我装爱马仕表盘」，助手会全程代跑，只在输密码和验证码时找你。工具带 AI 模式（--agent），会把每一步状态报给助手。
+
 ## 第一步：准备
 1. Windows 10/11 电脑，装好 iTunes（需要 Apple Mobile Device Service；装完打开一次 iTunes，能看到手机就对了）。
 2. 原版 HermesEnabler.ipa（不要用改过包名的版本，会被拒绝）。
