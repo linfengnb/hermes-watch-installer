@@ -17,7 +17,7 @@ Windows 工具：把 HermesEnabler 爱马仕表盘一次装到 iPhone 和 Apple 
 - 证书满额提示：换一个没装过东西的 Apple ID 即可
 
 ## 下载
-最新版：https://github.com/linfengnb/hermes-watch-installer/releases/download/v1.1/hermes-watch-installer.zip
+最新版：https://github.com/linfengnb/hermes-watch-installer/releases/download/v1.2/hermes-watch-installer.zip
 包里有工具 iloader-cli.exe、中文使用说明和执行指南 PDF。
 
 ## 安装步骤
@@ -42,6 +42,9 @@ Windows 工具：把 HermesEnabler 爱马仕表盘一次装到 iPhone 和 Apple 
 
 运行状态对照（--agent 模式逐行输出）：
 - STATUS: device_found → 已找到手机，等待
+- STATUS: watch_pair_confirm → 手表上点「信任」
+- STATUS: watch_devmode_required / watch_devmode_waiting → 按提示在手表上开开发者模式开关，工具在等
+- STATUS: watch_devmode_on / iphone_devmode_on → 已开好，自动继续
 - STATUS: login_prompt_email → 输入邮箱
 - STATUS: login_prompt_password → 输入密码
 - STATUS: login_prompt_2fa → 输入验证码
